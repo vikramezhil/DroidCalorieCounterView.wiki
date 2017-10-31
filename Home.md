@@ -8,4 +8,4 @@
 
 * [Example](https://github.com/vikramezhil/DroidCalorieCounterView/wiki/3.-Example)
 
-* [JavaDoc](https://jitpack.io/com/github/vikramezhil/DroidCalorieCounterView/v1.0.0/javadoc/)
+* [JavaDoc](https://jitpack.io/com/github/vikramezhil/DroidCalorieCounterView/v1.0/javadoc/)
